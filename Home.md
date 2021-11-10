@@ -6,7 +6,7 @@ Welcome to the BfaCore-Reforged wiki !
 ## Pull requests
 
 * **Respect the update file names** | _date_nametable_correctiontype_xxx_subject.sql_
-  * **date :** _day/month/year_
+  * **date :** _year/month/day_
   * **nametable :** _auth, char, hotfixes or world_
   * **correctiontype :** _fix, update, sniff, ..._
   * **xxx :** _name of dungeon, name of boss, name of quest, ..._
