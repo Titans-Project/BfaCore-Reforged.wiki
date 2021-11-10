@@ -21,7 +21,11 @@ Welcome to the BfaCore-Reforged wiki !
 *    BfaCore Reforged    *
 **************************
 */ 
-```  
+``` 
+* **Add "credit" with your name after the corypight.** 
+``` 
+-- Credit : name
+``` 
 
 ## Download
 * Database : [Release](https://github.com/Boralus-Project/BfaCore-Reforged/releases)
