@@ -22,7 +22,7 @@ Welcome to the BfaCore-Reforged wiki !
 **************************
 */ 
 ``` 
-* **Add "credit" with your name after the corypight.** 
+* **Add "credit" with your name after the coryright.** 
 ``` 
 -- Credit : name
 ``` 
