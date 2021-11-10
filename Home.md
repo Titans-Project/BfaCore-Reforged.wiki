@@ -5,11 +5,14 @@ Welcome to the BfaCore-Reforged wiki !
 
 ## Pull requests
 
-* **Respect the update file names** | ex : _date_nametable_correctiontype_subject.sql_ --> _10_11_2021_world_Fix_Auchindoun_gameobject.sql_
+* **Respect the update file names** | _date_nametable_correctiontype_xxx_subject.sql_
   * **date :** _day/month/year_
   * **nametable :** _auth, char, hotfixes or world_
   * **correctiontype :** _fix, update, sniff, ..._
+  * **xxx :** _name of dungeon, name of boss, name of quest, ..._
   * **subject :** _xxx gameobject, xxx spell, xxx creature, ..._
+
+`Ex :  10_11_2021_world_Fix_Auchindoun_gameobject.sql`
 
 * **Add the coryright project typo _"BfaCore Reforged"_ to your file.**
 ```
