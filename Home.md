@@ -10,7 +10,7 @@ Welcome to the BfaCore-Reforged wiki !
   * **nametable :** _auth, char, hotfixes or world_
   * **correctiontype :** _fix, update, sniff, ..._
   * **xxx :** _name of dungeon, name of boss, name of quest, ..._
-  * **subject :** _xxx gameobject, xxx spell, xxx creature, ..._
+  * **subject :** _gameobject, spell, creature, ..._
 
 `Ex :  10_11_2021_world_Fix_Auchindoun_gameobject.sql`
 
