@@ -50,7 +50,14 @@ The objective is to keep a homogeneity in the commits to find a fix more easily.
 
 ***
 
-## Download
-* Database : [Release](https://github.com/Boralus-Project/BfaCore-Reforged/releases)
-* Client Data : [Discord](https://discord.gg/nVGjwVBD9A)
-* Client : [Discord](https://discord.gg/nVGjwVBD9A)
+## Issues
+* **Please submit your bug reports like this :** 
+
+```
+Type :
+Name :
+WoWhead link :
+Explanation :
+
+Screenshot : (optional)
+```
