@@ -10,14 +10,6 @@ Welcome to the BfaCore-Reforged wiki !
 
 ❌ `Warlock spell corruption don't have good damage` 
 
-***
-* **Don't mix multiple pull requests.**
-
-The objective is to keep a homogeneity in the commits to find a fix more easily.
-
-❌`Fix Warlock spell "corruption" + update Fireland + fix Allied races crash` 
-
-✔️`Fix Auchindoun start + fix Tuulani text + update Azzakel boss spells` and `Spells/Warlock : Fix Warlock spell "corruption"` and `Script/Fireland : Fix crash`
 
 ***
 
